@@ -21,9 +21,9 @@ requests==2.32.3
 
 **Temuan 1:** Data rahasia dan alamat layanan ditulis langsung di dalam kode program:
 
-- DATABASE_URL = "postgresql://admin:SuperSecret123@db.internal.foodgo.com:5432/orders"
+- DATABASE_URL = "postgresql://admin:***@[db.internal.foodgo.com:5432/orders](https://db.internal.foodgo.com:5432/orders)"
 
-- PAYMENT_API_KEY = "[REDACTED]"
+- PAYMENT_API_KEY = "sk_live_4f9a... (sensor)"
 
 - Alamat layanan pembayaran "https://api.paymentgateway.example.com/v1/notify" di dalam fungsi kirim_notifikasi_pembayaran().
 Selain itu, isi DATABASE_URL yang memuat kata sandi ikut ditampilkan utuh ke layar saat program dijalankan.
