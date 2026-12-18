@@ -23,7 +23,7 @@ requests==2.32.3
 
 - DATABASE_URL = "postgresql://admin:SuperSecret123@db.internal.foodgo.com:5432/orders"
 
-- PAYMENT_API_KEY = "sk_live_4f9a8b2c1d3e4f5a6b7c8d9e0f1a2b3c"
+- PAYMENT_API_KEY = "[REDACTED]"
 
 - Alamat layanan pembayaran "https://api.paymentgateway.example.com/v1/notify" di dalam fungsi kirim_notifikasi_pembayaran().
 Selain itu, isi DATABASE_URL yang memuat kata sandi ikut ditampilkan utuh ke layar saat program dijalankan.
